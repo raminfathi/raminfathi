@@ -15,18 +15,26 @@
 ### About Me
 - 🔭 **Data & AI Engineer** building scalable Python ETL pipelines, hybrid Data Lakes (`PostgreSQL/pgvector`, `MongoDB`, `MinIO`), and LLM / `BGE-M3` semantic entity resolution systems across **2M+ records**.
 - 🚆 **M.Sc. in Railway Control & Signaling** (*Iran University of Science and Technology — Outstanding Student*), translating peer-reviewed railway safety & computer vision research into open-source engineering software.
-- ⚙️ Passionate about **CPU-optimized Computer Vision (ONNX/YOLO)**, **Go & Python Backend Engineering**, **ETCS L2/Interlocking (IXL), Operations Research (OR-Tools) & Safe-RL**, and **Dockerized Linux systems**.
+- ⚙️ Passionate about **CPU-optimized Computer Vision (ONNX/YOLO)**, **Go & Python Backend Engineering**, **ETCS L2/Interlocking (IXL), Train Performance Simulation (TPC/ATO), Operations Research (OR-Tools) & Safe-RL**, and **Dockerized Linux systems**.
 
 ---
 
 ### Flagship Open-Source Projects
 
+#### 🚆 Railway Engineering & Signaling Suite
+
 | Project | Domain | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
 | [**RailCore**](https://github.com/raminfathi/RailCore) | **Vital IXL, ETCS L2 RBC & AI Dispatching Platform** | `Go` `Python` `FastAPI` `React` `TypeScript` `OR-Tools` `Docker` | Strict Vital/Non-Vital architecture with zero-dep Go Electronic Interlocking, ETCS L2 RBC & HIL/PLC bridge, NetworkX auto-signaling CAD (`railML 3.2`), bilingual CTC HMI, Iran 6-corridor OCC map, CP-SAT rescheduler & Action-Masked Safe-RL Lab |
+| [**RailMotion**](https://github.com/raminfathi/RailMotion) | **Train Performance Calculator (TPC), ETCS/ATP & ATO Eco-Driving** | `Go` `Fiber` `WebSocket` `React` `TypeScript` `Tailwind` `Docker` | High-speed RK4 longitudinal dynamics engine with exact Davis resistance, cubic balancing speed ($V_{\text{bal}}$), ruling grade ($Q_{\max}$), diesel BSFC & electric regen energy models, ETCS braking supervision curves (`Permitted/SBI/EBI`), ATO coasting optimizer & live interactive Cab DMI |
 | [**RailSight**](https://github.com/raminfathi/railsight) | **Cab-View Railway ADAS & ETCS DMI** | `Python` `FastAPI` `ONNX` `React` `TypeScript` `SQLite` `Docker` | Dual-ONNX CPU perception (`114ms`), `1435mm` monocular depth & curved BEV radar, SPAD vs. `NLine` filtering, UIC braking physics coupled to **TRR 2026** Weather Stress Lab |
 | [**RailGuard Pro**](https://github.com/raminfathi/RailGuard) | **Railway Safety & Brake Calculator** | `Go` `Fyne v2` `SQLite` | Cross-platform (Desktop & Android) engineering tool for pre-departure freight train inspections, hazmat compliance & UIC braking percentage calculation |
-| [**SentryGo**](https://github.com/raminfathi/sentrygo) | **Smart RTSP Surveillance System** | `Go` `FFmpeg` `RTSP` `Web` | Lightweight self-hosted 24/7 MKV camera monitoring with authenticated low-latency web dashboard & instant Telegram / Bale / SMS burst-motion alerting |
+
+#### 🛠️ Systems, IoT & General Engineering
+
+| Project | Domain | Stack | Highlights |
+| :--- | :--- | :--- | :--- |
+| [**SentryGo**](https://github.com/raminfathi/sentrygo) | **Smart Home RTSP Surveillance System** | `Go` `FFmpeg` `RTSP` `Web` | Lightweight self-hosted 24/7 MKV camera monitoring with authenticated low-latency web dashboard & instant Telegram / Bale / SMS burst-motion alerting |
 
 ---
 
